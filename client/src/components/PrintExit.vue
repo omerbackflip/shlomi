@@ -1,7 +1,7 @@
 <template>
     <v-dialog v-model="exitDialog" width="1200" @keydown.esc="exitDialog = false">
         <v-card :style="{ 'padding-top': topPadding, 'padding-right': rightPadding, height: '100%' }" class="elevation-0">
-            <v-card-title class="text-h4 padding-title text-center">
+            <v-card-title class="text-h5 padding-title text-center">
              כרטיס תיקון מס' - {{ticket.ticketId}}
             </v-card-title>
             <v-container>

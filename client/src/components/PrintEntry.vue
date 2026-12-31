@@ -1,7 +1,8 @@
 <template>
     <v-dialog v-model="entryDialog" width="1200" @keydown.esc="entryDialog = false">
         <v-card :style="{ 'padding-top': topPadding, 'padding-right': rightPadding, height: '100%' }" class="elevation-0">
-            <v-card-title class="text-h5 text-center">
+            <v-card-title class="text-h4 text-center">
+               <span class="whatsapp-note">ווצאפ בלבד 053-4250430</span>
                שובר הזמנת תיקון מס'  - {{ticket.ticketId}}
             </v-card-title>
             <v-container class="generic1">
@@ -198,6 +199,12 @@ export default {
     }
     .text-center{
         place-content: center;
+    }
+
+    .whatsapp-note {
+        font-size: 12px;
+        margin-right: 12px;
+        /* direction: rtl; */
     }
 
     .field-text{
