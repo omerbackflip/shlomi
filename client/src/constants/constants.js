@@ -31,6 +31,7 @@ export const ROUTE_LIST = [
     {icon: 'mdi-briefcase-check', text: 'כרטיסי תיקון', route: '/'},
     {icon: 'mdi-account-multiple-check', text: 'לקוחות', route: '/customers'},
     {icon: 'mdi-file-table-box-multiple', text: 'טבלאות', route: '/tables'},
+    {icon: 'mdi-file-table-box-multiple', text: 'טבלאות (ישן)', route: '/tables-old'},
     {icon: 'mdi-cash-multiple', text: 'יבוא נתונים', route: '/import'},
     {icon: 'mdi-cash-multiple', text: 'ספר טלפונים', route: '/phones'},
     {icon: 'mdi-cash-multiple', text: 'תשלומים לספקים', route: '/payments'},

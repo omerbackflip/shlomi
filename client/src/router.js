@@ -27,6 +27,11 @@ export default new Router({
       component: () => import("./components/TableList")
     },
     {
+      path: "/tables-old",
+      name: "table-list-old",
+      component: () => import("./components/TableListOld")
+    },
+    {
       path: "/import",
       name: "import-data",
       component: () => import("./components/ImportCSV")
